@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f4f2ed" />
+  <meta name="description" content="Selected works by Areesha Mahboob — architecture, spatial design, digital fabrication and visual storytelling." />
+  <title>Areesha Mahboob — Selected Works</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root{
+  --paper:#f4f2ed;--ink:#171716;--muted:#77756f;--line:#c9c6be;--red:#e23a35;--white:#fff;
+  --sans:'Space Grotesk',Arial,sans-serif;--mono:'DM Mono',monospace;--ease:cubic-bezier(.22,.75,.18,1);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);overflow-x:hidden;cursor:none}a,button{color:inherit;font:inherit}a{text-decoration:none}button{border:0;background:none;cursor:none}.mono,.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.08em}.red-text{color:var(--red)}.noise{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}.scroll-progress{position:fixed;z-index:120;top:0;left:0;width:100%;height:2px;background:transparent}.scroll-progress span{display:block;height:100%;width:0;background:var(--red)}.cursor-dot{position:fixed;z-index:150;top:0;left:0;width:8px;height:8px;border-radius:50%;background:var(--red);pointer-events:none;transform:translate(-50%,-50%);transition:width .2s,height .2s,background .2s;mix-blend-mode:multiply}.cursor-label{position:fixed;z-index:149;top:0;left:0;pointer-events:none;background:var(--red);color:white;padding:9px 12px;border-radius:30px;font:9px var(--mono);letter-spacing:.06em;opacity:0;transform:translate(15px,16px) scale(.8);transition:opacity .2s,transform .2s}.cursor-label span{font-size:12px;margin-left:8px}.cursor-label.visible{opacity:1;transform:translate(15px,16px) scale(1)}.cursor-dot.big{width:30px;height:30px;background:rgba(226,58,53,.15);border:1px solid var(--red)}
+.intro{position:fixed;inset:0;z-index:200;background:var(--ink);color:var(--paper);display:flex;flex-direction:column;justify-content:space-between;padding:30px 4.2vw 26px;overflow:hidden;transition:transform 1s var(--ease),opacity .7s}.intro.exit{transform:translateY(-102%);opacity:.6}.intro-top,.intro-bottom{display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2}.intro-top{color:#99978e}.intro-center{position:relative;z-index:2;margin:auto 0;padding:7vh 0}.intro-name{font-size:clamp(76px,17.6vw,270px);line-height:.74;letter-spacing:-.105em;font-weight:600;margin:22px 0 26px}.intro-name>span:first-child{color:var(--red)}.intro-dot{color:var(--red)}.intro-sub{font-size:clamp(16px,2.1vw,27px);line-height:1.22;letter-spacing:-.04em;margin-left:9px}.intro-bottom{align-items:flex-end}.intro-hint,.intro-foot{color:#99978e}.entry-actions{display:flex;gap:10px;flex-wrap:wrap}.entry-button{border:1px solid var(--red);color:var(--paper);padding:14px 18px;font:10px var(--mono);letter-spacing:.04em;transition:background .25s,color .25s}.entry-button span{margin-left:24px;color:var(--red);font-size:15px}.entry-button:hover{background:var(--red)}.entry-button:hover span{color:white}.entry-quiet{border-color:#6b6963;color:#c2c0b8}.intro-orbit{position:absolute;border:1px solid rgba(244,242,237,.12);border-radius:50%;pointer-events:none}.orbit-one{width:58vw;height:58vw;right:-17vw;top:-31vw}.orbit-two{width:44vw;height:44vw;right:-10vw;top:-24vw;border-color:rgba(226,58,53,.55)}.intro-crosshair{position:absolute;right:12%;bottom:20%;font-size:32px;color:var(--red);font-weight:300;animation:rotate 15s linear infinite}@keyframes rotate{to{transform:rotate(360deg)}}
+.site-shell{opacity:0;visibility:hidden;transition:opacity .7s}.site-shell.entered{opacity:1;visibility:visible}.site-header{height:74px;position:sticky;top:0;z-index:90;display:flex;align-items:center;justify-content:space-between;padding:0 4.2vw;background:rgba(244,242,237,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(23,23,22,.13)}.brand{font-size:24px;font-weight:700;letter-spacing:-.1em}.brand span{font:9px var(--mono);vertical-align:top;letter-spacing:0;margin-left:4px;color:var(--red)}.main-nav{display:flex;align-items:center;gap:clamp(20px,3vw,50px);margin-left:10vw}.main-nav a{font:10px var(--mono);letter-spacing:.04em;position:relative}.main-nav a:after,.contact-links a:after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:1px;background:var(--red);transition:width .3s}.main-nav a:hover:after,.contact-links a:hover:after{width:100%}.main-nav i{font-style:normal;color:var(--red);font-size:8px;margin-left:3px}.nav-arrow{color:var(--red);font-size:14px}.header-right{display:flex;align-items:center;gap:22px}.live-status{font:9px var(--mono);color:#5d5b55;white-space:nowrap}.live-status b{display:inline-block;width:6px;height:6px;border-radius:50%;background:#42a66c;margin:0 6px 1px 0;box-shadow:0 0 0 4px rgba(66,166,108,.12)}.sound-toggle{font-size:9px;color:var(--muted);letter-spacing:.06em}.sound-toggle:hover{color:var(--red)}.menu-toggle{display:none;width:28px;padding:6px}.menu-toggle span{display:block;height:1px;background:var(--ink);margin:5px 0}
+.hero{min-height:calc(100svh - 74px);padding:30px 4.2vw 0;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.hero-meta{display:flex;justify-content:space-between;color:var(--muted)}.hero-title-wrap{position:relative;padding:8vh 0 4vh}.hero-kicker{margin:0 0 14px 8px;font:11px var(--mono);letter-spacing:.11em}.hero-title{font-size:clamp(80px,16vw,245px);line-height:.73;letter-spacing:-.105em;margin:0;font-weight:600;position:relative;z-index:2}.hero-outline{-webkit-text-stroke:1.5px var(--ink);color:transparent;letter-spacing:-.115em}.hero-asterisk{display:inline-block;color:var(--red);font-size:.37em;vertical-align:top;letter-spacing:0;margin:3.5vw 0 0 1.1vw;animation:rotate 22s linear infinite}.hero-side-note{position:absolute;right:2vw;top:18%;line-height:1.8;color:var(--muted);text-align:right}.hero-side-note span{color:var(--red);font-size:25px}.hero-bottom{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:20px;position:relative;z-index:2;padding-bottom:55px}.hero-intro{max-width:360px;font-size:15px;line-height:1.45;letter-spacing:-.035em;margin:0}.round-link{width:112px;height:112px;border:1px solid var(--red);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--red);font:9px var(--mono);line-height:1.5;text-align:center;transition:background .3s,color .3s,transform .4s var(--ease)}.round-link b{font-size:17px;font-weight:400;margin-top:4px}.round-link:hover{background:var(--red);color:white;transform:rotate(-12deg) scale(1.05)}.hero-index{text-align:right;display:flex;flex-direction:column;gap:6px;color:var(--muted)}.hero-index strong{font:13px var(--mono);color:var(--ink);font-weight:400}.hero-doodle{position:absolute;bottom:0;left:0;width:100%;height:150px;fill:none;stroke:var(--red);stroke-width:1;opacity:.5;pointer-events:none}.hero-doodle path{stroke-dasharray:6 7;animation:dash 32s linear infinite}@keyframes dash{to{stroke-dashoffset:-800}}
+.section-pad{padding:120px 4.2vw}.work-section{background:#e9e7e0}.section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:45px}.eyebrow{margin:0 0 16px;text-transform:uppercase}.section-heading h2,.manifesto h2,.contact-section h2{font-size:clamp(54px,8.6vw,130px);font-weight:600;letter-spacing:-.09em;line-height:.82;margin:0;text-transform:uppercase}.serif-italic{font-family:Georgia,serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.1em}.section-aside{font-size:14px;line-height:1.5;max-width:270px;margin:0 0 5px;color:#5f5d56}.work-toolbar{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:15px 0;display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}.filter-list{display:flex;gap:7px;flex-wrap:wrap}.filter-chip{border:1px solid transparent;padding:8px 12px;border-radius:30px;font:9px var(--mono);letter-spacing:.05em;color:#68665e;transition:all .2s}.filter-chip sup{color:var(--red);font-size:8px}.filter-chip:hover,.filter-chip.active{border-color:var(--ink);color:var(--ink)}.filter-chip.active{background:var(--ink);color:var(--paper)}.filter-chip.active sup{color:#ff6b64}.view-switch{display:flex;align-items:center;gap:10px;color:var(--muted)}.view-button{font-size:16px;color:#999;line-height:1}.view-button.active{color:var(--red)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:45px 22px}.project-card{display:block;text-align:left;min-width:0;padding:0;opacity:1;transform:translateY(0);transition:opacity .25s,transform .35s var(--ease)}.project-card.hidden{display:none}.card-featured{grid-column:1/-1}.card-top{display:flex;justify-content:space-between;color:#68665e;margin-bottom:10px;font-size:9px}.card-image{display:block;position:relative;background:#d7d4cc;overflow:hidden;aspect-ratio:1.58;isolation:isolate}.card-featured .card-image{aspect-ratio:2.05}.card-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .75s var(--ease),filter .5s;filter:saturate(.78)}.project-card:hover .card-image img{transform:scale(1.035);filter:saturate(1)}.image-stamp{position:absolute;right:18px;bottom:18px;width:69px;height:69px;border-radius:50%;background:var(--red);color:white;display:flex;align-items:center;justify-content:center;text-align:center;font:9px/1.45 var(--mono);letter-spacing:.05em;opacity:0;transform:scale(.65) rotate(-16deg);transition:opacity .3s,transform .4s var(--ease)}.project-card:hover .image-stamp{opacity:1;transform:scale(1) rotate(0)}.card-bottom{display:flex;align-items:flex-start;justify-content:space-between;padding-top:14px}.card-bottom b{display:block;font-size:clamp(18px,2.1vw,28px);font-weight:500;letter-spacing:-.05em}.card-bottom small{display:block;margin-top:4px;font:10px var(--mono);color:#77756f}.card-bottom>i{font-style:normal;font-size:21px;color:var(--red);transition:transform .25s}.project-card:hover .card-bottom>i{transform:translate(4px,-4px)}.work-grid.list-mode{display:block}.list-mode .project-card{display:grid;grid-template-columns:60px minmax(190px,1.1fr) minmax(170px,1fr) 30px;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding:13px 0}.list-mode .project-card.hidden{display:none}.list-mode .project-card .card-top{display:contents}.list-mode .card-top span:first-child{grid-column:1;font:10px var(--mono);color:var(--muted)}.list-mode .card-top span:last-child{display:none}.list-mode .card-image{grid-column:3;grid-row:1;aspect-ratio:16/5}.list-mode .card-bottom{grid-column:2;grid-row:1;padding:0}.list-mode .card-bottom b{font-size:22px}.list-mode .card-bottom small{font-size:9px}.list-mode .card-bottom>i{grid-column:4}.list-mode .image-stamp{display:none}.work-end{border-top:1px solid var(--ink);padding-top:15px;margin-top:55px;display:flex;justify-content:space-between;color:var(--muted);font-size:9px}
+.manifesto{position:relative;overflow:hidden;min-height:760px}.manifesto-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:85px}.manifesto-top .eyebrow{margin:0}.manifesto-top>span{color:var(--muted)}.manifesto-layout{display:grid;grid-template-columns:1.3fr .7fr;gap:8vw;align-items:end;position:relative;z-index:2}.manifesto h2{font-size:clamp(75px,12vw,180px)}.manifesto-copy{max-width:425px;padding-bottom:8px}.manifesto-lede{font-size:clamp(21px,2.3vw,32px);letter-spacing:-.055em;line-height:1.1;margin:0 0 25px}.manifesto-copy>p:not(.manifesto-lede){font-size:13px;line-height:1.6;color:#646159;margin:0 0 15px}.text-link{display:inline-block;font:10px var(--mono);margin-top:12px;border-bottom:1px solid var(--red);padding-bottom:8px}.text-link span{color:var(--red);margin-left:24px;font-size:14px}.orbit-graphic{position:absolute;right:5vw;top:245px;width:330px;height:330px;pointer-events:none;opacity:.8}.orbit-ring{position:absolute;inset:0;border:1px solid var(--red);border-radius:50%;transform:rotate(30deg) scaleY(.3)}.ring-b{transform:rotate(-46deg) scaleY(.5);border-color:#777}.ring-c{transform:rotate(0) scaleY(.8);border-style:dashed;border-color:var(--line)}.orbit-graphic span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:70px;font-weight:600;letter-spacing:-.13em}.orbit-graphic i{position:absolute;right:20px;top:40px;color:var(--red);font-size:25px;font-style:normal;animation:rotate 20s linear infinite}.discipline-strip{margin-top:120px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:15px;padding:19px 0;font:10px var(--mono);letter-spacing:.07em;flex-wrap:wrap}.discipline-strip span:nth-child(even){color:var(--red);font-size:17px}
+.info-section{background:var(--ink);color:var(--paper)}.info-heading{margin-bottom:75px}.info-section .section-aside{color:#a5a198}.info-section .eyebrow{color:var(--red)}.info-columns{display:grid;grid-template-columns:1fr 1fr;gap:8vw}.column-heading{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #57554e;padding-bottom:14px;margin-bottom:12px}.column-heading h3{font:11px var(--mono);letter-spacing:.08em;margin:0}.column-heading span{color:#8c8980;font-size:9px}.timeline-item{display:grid;grid-template-columns:135px 1fr;gap:15px;padding:15px 0;border-bottom:1px solid #373631}.timeline-item time{font:9px var(--mono);color:#99968d;padding-top:4px}.timeline-item h4{font-size:17px;letter-spacing:-.04em;font-weight:500;margin:0 0 4px}.timeline-item p{font-size:11px;color:#b5b1a7;line-height:1.4;margin:0}.timeline-item small{display:block;font-size:10px;line-height:1.45;color:#858178;margin-top:6px}.mini-block{padding:23px 0;border-bottom:1px solid #373631}.mini-block .eyebrow{margin:0 0 9px;font-size:9px}.mini-block>p:last-child{font-size:11px;line-height:1.7;color:#b5b1a7;margin:0}.mini-block strong{color:var(--paper);font-weight:500}.toolkit-block{margin-top:85px}.tool-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}.tool-tags span{border:1px solid #4a4842;border-radius:30px;padding:10px 13px;color:#d5d2ca;font:9px var(--mono);transition:background .2s,border .2s}.tool-tags span:hover{background:var(--red);border-color:var(--red);color:white}
+.contact-section{position:relative;min-height:650px;overflow:hidden;background:var(--red);color:var(--paper)}.contact-top{display:flex;justify-content:space-between;align-items:center}.contact-top .eyebrow{margin:0}.contact-top>span{opacity:.72}.contact-section h2{font-size:clamp(80px,14vw,210px);margin-top:120px;position:relative;z-index:2}.contact-section h2 .serif-italic{font-size:.9em}.contact-section .red-text{color:var(--ink)}.contact-bottom{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:end;gap:30px;margin-top:85px}.email-link{font:clamp(13px,1.5vw,20px) var(--mono);border-bottom:1px solid rgba(255,255,255,.6);padding-bottom:10px}.email-link span{font-size:20px;margin-left:18px}.contact-links{display:flex;gap:22px;flex-wrap:wrap}.contact-links a,.contact-links button{font:9px var(--mono);position:relative;color:rgba(255,255,255,.85);padding:0 0 5px}.contact-links a:after,.contact-links button:after{background:var(--paper);bottom:0}.contact-stamp{position:absolute;right:10vw;top:27%;width:155px;height:155px;border:1px solid rgba(255,255,255,.65);border-radius:50%;transform:rotate(16deg);display:flex;align-items:center;justify-content:center;text-align:center;font:17px/1.1 var(--mono);letter-spacing:-.05em}.contact-stamp span{position:absolute;right:0;top:-10px;font-size:24px}.site-footer{padding:22px 4.2vw;display:flex;justify-content:space-between;gap:15px;color:#77756f;font-size:9px}.site-footer b{color:var(--red)}.site-footer a{color:var(--ink)}
+.project-modal{position:fixed;inset:0;z-index:180;display:flex;align-items:stretch;justify-content:flex-end;visibility:hidden;pointer-events:none}.project-modal.open{visibility:visible;pointer-events:auto}.modal-backdrop{position:absolute;inset:0;background:rgba(13,13,12,.72);opacity:0;transition:opacity .35s}.project-modal.open .modal-backdrop{opacity:1}.modal-panel{position:relative;z-index:1;width:min(1180px,96vw);height:100%;background:var(--paper);transform:translateX(102%);transition:transform .65s var(--ease);display:flex;flex-direction:column}.project-modal.open .modal-panel{transform:translateX(0)}.modal-header{height:56px;flex-shrink:0;padding:0 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:9px}.modal-header button{font:9px var(--mono)}.modal-header b{font-size:20px;color:var(--red);margin-left:12px;vertical-align:-2px}.modal-content{display:grid;grid-template-columns:minmax(280px,.75fr) minmax(0,1.25fr);gap:30px;padding:30px;overflow:auto;min-height:0;flex:1}.modal-copy{position:sticky;top:0;align-self:start}.modal-copy .eyebrow{margin:8px 0 15px}.modal-copy h2{font-size:clamp(38px,5vw,70px);letter-spacing:-.09em;line-height:.88;margin:0}.modal-meta{font:10px var(--mono);color:var(--muted);margin:16px 0 28px}.modal-description{font-size:14px;line-height:1.55;max-width:420px}.modal-facts{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}.modal-facts span{border:1px solid var(--line);border-radius:30px;padding:7px 10px;font:9px var(--mono);color:#5f5d56}.modal-controls{display:flex;align-items:center;gap:18px;margin-top:38px}.modal-controls button{width:36px;height:36px;border:1px solid var(--ink);border-radius:50%;font-size:18px;transition:background .2s,color .2s}.modal-controls button:hover{background:var(--red);border-color:var(--red);color:white}.modal-controls span{font:9px var(--mono);color:var(--muted)}.modal-project-nav{display:flex;justify-content:space-between;gap:15px;border-top:1px solid var(--line);padding-top:16px;margin-top:38px}.modal-project-nav button{font:9px var(--mono);color:#6c6962}.modal-project-nav button:hover{color:var(--red)}.modal-gallery{min-width:0}.gallery-image-wrap{background:#e5e3dc;min-height:250px;display:flex;align-items:center;justify-content:center;overflow:hidden}.gallery-image-wrap img{display:block;width:100%;height:auto;max-height:calc(100vh - 160px);object-fit:contain}.gallery-caption{display:flex;justify-content:space-between;gap:15px;color:#848178;font-size:8px;padding:10px 0}.gallery-thumbs{display:flex;gap:7px;overflow-x:auto;padding:10px 0 12px}.gallery-thumb{flex:0 0 90px;height:62px;padding:0;border:1px solid transparent;opacity:.55;overflow:hidden}.gallery-thumb.active{border-color:var(--red);opacity:1}.gallery-thumb img{width:100%;height:100%;object-fit:cover}.toast{position:fixed;z-index:220;right:25px;bottom:25px;background:var(--ink);color:white;padding:14px 18px;font:9px var(--mono);letter-spacing:.06em;transform:translateY(100px);opacity:0;transition:transform .4s var(--ease),opacity .4s}.toast.show{transform:translateY(0);opacity:1}.toast span{color:var(--red);margin-left:18px}
+@media (max-width:900px){.main-nav{margin-left:0;gap:18px}.live-status{display:none}.hero-title{font-size:17vw}.manifesto-layout{grid-template-columns:1fr;gap:45px}.manifesto-copy{margin-left:28%;}.orbit-graphic{right:4vw;top:220px;width:240px;height:240px;opacity:.5}.info-columns{gap:4vw}.timeline-item{grid-template-columns:110px 1fr}.contact-stamp{right:5vw;top:30%;width:125px;height:125px}.modal-content{grid-template-columns:minmax(230px,.7fr) minmax(0,1.3fr);gap:20px;padding:22px}}
+@media (max-width:650px){body{cursor:auto}.cursor-dot,.cursor-label{display:none}.site-header{height:62px;padding:0 5vw}.main-nav{display:none;position:absolute;top:61px;left:0;right:0;background:var(--paper);padding:22px 5vw 25px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}.main-nav.open{display:flex}.main-nav a{font-size:12px}.header-right{gap:12px}.sound-toggle{font-size:8px}.menu-toggle{display:block}.hero{min-height:calc(100svh - 62px);padding:22px 5vw 0}.hero-meta{font-size:8px;gap:12px}.hero-title-wrap{padding:13vh 0 8vh}.hero-title{font-size:19vw;letter-spacing:-.11em}.hero-side-note{font-size:8px;top:2%;right:0}.hero-bottom{grid-template-columns:1fr auto;gap:20px;padding-bottom:70px}.hero-intro{font-size:13px;max-width:250px}.round-link{width:84px;height:84px;font-size:8px}.hero-index{grid-column:1/-1;text-align:left;flex-direction:row;justify-content:space-between}.hero-doodle{height:90px}.section-pad{padding:80px 5vw}.section-heading{display:block;margin-bottom:30px}.section-heading h2,.manifesto h2{font-size:17vw}.section-aside{margin-top:22px;font-size:12px;max-width:310px}.work-toolbar{align-items:flex-start;gap:15px}.filter-list{gap:2px}.filter-chip{padding:8px 9px;font-size:8px}.view-switch{gap:7px}.project-grid{grid-template-columns:1fr;gap:34px}.card-featured{grid-column:auto}.card-featured .card-image,.card-image{aspect-ratio:1.3}.card-bottom b{font-size:22px}.list-mode .project-card{grid-template-columns:42px 1fr 26px;gap:10px}.list-mode .card-image{display:none}.list-mode .card-bottom{grid-column:2}.list-mode .card-bottom>i{grid-column:3}.list-mode .card-top span:first-child{font-size:8px}.work-end{font-size:8px}.manifesto{min-height:unset}.manifesto-top{margin-bottom:75px;display:block}.manifesto-top>span{display:block;margin-top:15px;font-size:8px}.manifesto-layout{gap:35px}.manifesto-copy{margin-left:5%;max-width:390px}.manifesto-lede{font-size:24px}.manifesto-copy>p:not(.manifesto-lede){font-size:12px}.orbit-graphic{top:250px;right:-75px;width:220px;height:220px}.discipline-strip{margin-top:80px;justify-content:flex-start;font-size:8px}.discipline-strip span{margin-right:4px}.info-heading{margin-bottom:45px}.info-columns{grid-template-columns:1fr;gap:55px}.timeline-item{grid-template-columns:105px 1fr;gap:9px}.timeline-item h4{font-size:15px}.timeline-item p{font-size:10px}.toolkit-block{margin-top:55px}.tool-tags span{font-size:8px;padding:9px 10px}.contact-section{min-height:640px}.contact-top{display:block}.contact-top>span{display:block;margin-top:13px;font-size:8px}.contact-section h2{font-size:19vw;margin-top:120px}.contact-bottom{display:block;margin-top:100px}.email-link{font-size:11px}.contact-links{margin-top:28px;gap:15px}.contact-stamp{right:8vw;top:27%;width:95px;height:95px;font-size:12px}.site-footer{padding:20px 5vw;flex-wrap:wrap;font-size:8px}.intro{padding:23px 5vw}.intro-top{font-size:8px}.intro-name{font-size:22vw}.intro-sub{font-size:18px}.intro-bottom{display:block}.entry-actions{margin:18px 0 22px}.entry-button{padding:13px 12px;font-size:8px}.intro-hint,.intro-foot{font-size:8px}.intro-foot{display:block}.intro-orbit.orbit-one{width:90vw;height:90vw;right:-45vw;top:-35vw}.intro-orbit.orbit-two{width:72vw;height:72vw;right:-34vw;top:-25vw}.project-modal{align-items:stretch}.modal-panel{width:100vw}.modal-header{padding:0 18px;height:50px}.modal-content{display:flex;flex-direction:column;gap:18px;padding:20px 18px 30px}.modal-copy{position:relative;top:auto}.modal-copy h2{font-size:48px}.modal-meta{margin:10px 0 15px}.modal-description{font-size:12px;margin:0}.modal-facts{margin:13px 0}.modal-controls{margin-top:15px}.modal-project-nav{margin-top:18px;padding-top:12px}.gallery-image-wrap{min-height:0}.gallery-image-wrap img{max-height:none}.gallery-caption{font-size:7px}.gallery-caption span:last-child{display:none}.gallery-thumb{flex-basis:76px;height:53px}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+/* Small interaction states */
+body.modal-open{overflow:hidden}
+.project-modal button:disabled{opacity:.28;pointer-events:none}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in-view{opacity:1;transform:translateY(0)}
+::selection{background:var(--red);color:white}
+
+  </style>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-label" aria-hidden="true">OPEN FILE <span>↗</span></div>
+
+  <!-- Opening screen: choose a quiet or lightly sonified entry. -->
+  <section class="intro" id="intro" aria-label="Welcome">
+    <div class="intro-top mono"><span>INDEPENDENT DESIGN PORTFOLIO</span><span>ISTANBUL · TR</span></div>
+    <div class="intro-center">
+      <p class="eyebrow red-text">AREESHA MAHBOOB / 2026—27</p>
+      <h1 class="intro-name">A<span>R</span>EESHA<br>MAHBOOB<span class="intro-dot">.</span></h1>
+      <p class="intro-sub">A moving archive of spaces, objects<br>and ideas.</p>
+    </div>
+    <div class="intro-bottom">
+      <span class="mono intro-hint">CHOOSE HOW TO ENTER</span>
+      <div class="entry-actions">
+        <button class="entry-button" id="enterSound">ENTER WITH SOUND <span>↗</span></button>
+        <button class="entry-button entry-quiet" id="enterQuiet">ENTER QUIETLY <span>↗</span></button>
+      </div>
+      <span class="mono intro-foot">SCROLL IS THE ONLY WAY OUT</span>
+    </div>
+    <div class="intro-orbit orbit-one" aria-hidden="true"></div>
+    <div class="intro-orbit orbit-two" aria-hidden="true"></div>
+    <div class="intro-crosshair" aria-hidden="true">+</div>
+  </section>
+
+  <div class="site-shell" id="siteShell" aria-hidden="true">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Areesha Mahboob home">AM<span>®</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">WORK <i>09</i></a>
+        <a href="#about">ABOUT</a>
+        <a href="#experience">INFO</a>
+        <a href="#contact">CONTACT <span class="nav-arrow">↗</span></a>
+      </nav>
+      <div class="header-right">
+        <span class="live-status"><b></b> AVAILABLE FOR SELECT PROJECTS</span>
+        <button class="sound-toggle mono" id="soundToggle" aria-pressed="false">SOUND: OFF</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu"><span></span><span></span></button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-meta mono">
+          <span>ARCHITECTURE / SPATIAL DESIGN / DIGITAL MAKING</span>
+          <span id="localClock">IST — --:--:--</span>
+        </div>
+        <div class="hero-title-wrap">
+          <p class="hero-kicker red-text">HELLO, I'M AREESHA.</p>
+          <h1 id="heroTitle" class="hero-title">I MAKE<br><span class="hero-outline">SPACE</span><span class="hero-asterisk">✳</span><br>MAKE SENSE.</h1>
+          <div class="hero-side-note mono">ARCHITECTURE<br>MEETS CURIOSITY<br><span>↘</span></div>
+        </div>
+        <div class="hero-bottom">
+          <p class="hero-intro">I work across architecture, objects and digital experiences — moving between spatial thinking, visualisation, fabrication and the stories places hold.</p>
+          <a class="round-link" href="#work" aria-label="Explore selected works"><span>SCROLL<br>TO EXPLORE</span><b>↓</b></a>
+          <div class="hero-index mono"><span>SELECTED WORKS</span><strong>2022—2026</strong></div>
+        </div>
+        <svg class="hero-doodle" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 118 C 110 6, 168 202, 310 105 S 470 21, 570 112 S 744 208, 850 88 S 1055 4, 1134 102 S 1300 197, 1460 60"/><path d="M-20 132 C 110 20, 168 216, 310 119 S 470 35, 570 126 S 744 222, 850 102 S 1055 18, 1134 116 S 1300 211, 1460 74"/></svg>
+      </section>
+
+      <section class="work-section section-pad" id="work">
+        <div class="section-heading">
+          <div><p class="eyebrow red-text">01 / SELECTED WORK</p><h2>THE <span class="serif-italic">work</span> FILES<span class="red-text">.</span></h2></div>
+          <p class="section-aside">A collection of architectural explorations, adaptive systems, small objects and digital experiments. Pick a file to open it.</p>
+        </div>
+        <div class="work-toolbar">
+          <div class="filter-list" role="group" aria-label="Filter projects">
+            <button class="filter-chip active" data-filter="all">ALL <sup>09</sup></button>
+            <button class="filter-chip" data-filter="architecture">ARCHITECTURE</button>
+            <button class="filter-chip" data-filter="object">OBJECTS</button>
+            <button class="filter-chip" data-filter="professional">PROFESSIONAL</button>
+          </div>
+          <div class="view-switch mono"><span>VIEW</span><button id="gridView" class="view-button active" aria-label="Grid view">▦</button><button id="listView" class="view-button" aria-label="List view">☷</button></div>
+        </div>
+        <div class="project-grid" id="projectGrid">
+          <button class="project-card card-featured" data-project="0" data-category="architecture">
+            <span class="card-top mono"><span>00 / DIGITAL HERITAGE</span><span>2026</span></span>
+            <span class="card-image"><img data-page="7" src="" alt="Invisible City augmented heritage mapping boards" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>Invisible City</b><small>Augmented cultural heritage mapping</small></span><i>↗</i></span>
+          </button>
+          <button class="project-card" data-project="1" data-category="architecture">
+            <span class="card-top mono"><span>01 / PUBLIC SPACE</span><span>2026</span></span>
+            <span class="card-image"><img data-page="11" src="" alt="Aquatic Waterfront floating platform architectural render" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>Aquatic Waterfront</b><small>Sea bath · Üsküdar, Türkiye</small></span><i>↗</i></span>
+          </button>
+          <button class="project-card" data-project="2" data-category="architecture">
+            <span class="card-top mono"><span>02 / CULTURAL SPACE</span><span>2025</span></span>
+            <span class="card-image"><img data-page="16" src="" alt="Morphing Spaces city stage pavilion visualization" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>Morphing Spaces</b><small>Multi-cultural centre · Ayvansaray</small></span><i>↗</i></span>
+          </button>
+          <button class="project-card" data-project="3" data-category="architecture">
+            <span class="card-top mono"><span>03 / MUSEUM</span><span>2022</span></span>
+            <span class="card-image"><img data-page="19" src="" alt="Interwoven Facets museum architectural render" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>Interwoven Facets</b><small>Museum · Edirne, Türkiye</small></span><i>↗</i></span>
+          </button>
+          <button class="project-card" data-project="4" data-category="architecture">
+            <span class="card-top mono"><span>04 / ADAPTIVE REUSE</span><span>2024</span></span>
+            <span class="card-image"><img data-page="25" src="" alt="Gastronomy Hub adaptive reuse architectural visualization" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>Gastronomy Hub</b><small>Adaptive reuse · Bafra, Türkiye</small></span><i>↗</i></span>
+          </button>
+          <button class="project-card" data-project="5" data-category="architecture">
+            <span class="card-top mono"><span>05 / COMMERCIAL</span><span>2022</span></span>
+            <span class="card-image"><img data-page="30" src="" alt="Mechanical Workshop architectural pavilion render" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>Mechanical Workshop</b><small>Commercial studio project · Karaköy</small></span><i>↗</i></span>
+          </button>
+          <button class="project-card" data-project="6" data-category="object">
+            <span class="card-top mono"><span>06 / FURNITURE</span><span>2024</span></span>
+            <span class="card-image"><img data-page="32" src="" alt="Stolik reimagined chair and book rack furniture details" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>Stolik</b><small>Furniture design · Reuse + 3D printing</small></span><i>↗</i></span>
+          </button>
+          <button class="project-card" data-project="7" data-category="object">
+            <span class="card-top mono"><span>07 / PARAMETRIC OBJECT</span><span>2024</span></span>
+            <span class="card-image"><img data-page="33" src="" alt="MAIZ parametric furniture technical drawings" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>MAIZ</b><small>Furniture design · Parametric study</small></span><i>↗</i></span>
+          </button>
+          <button class="project-card" data-project="8" data-category="professional">
+            <span class="card-top mono"><span>08 / PROFESSIONAL</span><span>2026</span></span>
+            <span class="card-image"><img data-page="35" src="" alt="Doner Shop contemporary quick-service restaurant interior" loading="lazy"><span class="image-stamp">OPEN<br>CASE ↗</span></span>
+            <span class="card-bottom"><span><b>Doner Shop</b><small>Interior design · Professional project</small></span><i>↗</i></span>
+          </button>
+        </div>
+        <div class="work-end mono"><span>YOU'VE REACHED THE END OF THE FILES</span><span>09 / 09 <span class="red-text">✳</span></span></div>
+      </section>
+
+      <section class="manifesto section-pad" id="about">
+        <div class="manifesto-top"><p class="eyebrow red-text">02 / A LITTLE ABOUT ME</p><span class="mono">NOT JUST BUILDINGS, BUT RELATIONSHIPS.</span></div>
+        <div class="manifesto-layout">
+          <h2>SPACE IS<br>NEVER <span class="serif-italic">just</span><br>SPACE<span class="red-text">.</span></h2>
+          <div class="manifesto-copy">
+            <p class="manifesto-lede">I’m an architect and spatial designer interested in the moments where the physical and digital worlds overlap.</p>
+            <p>My work moves between architectural design, visualisation, digital fabrication, heritage mapping and interface design. I enjoy turning a complex idea into something people can understand, experience or interact with — whether that becomes a space, a model, an object or a screen.</p>
+            <p>After completing my Bachelor of Architecture at Kadir Has University, I continued exploring the city through an ongoing Master's in Urban Transformation. I’m especially drawn to the way places change, how people shape them, and how design can make those layers visible.</p>
+            <a class="text-link" href="#experience">A FEW MORE DETAILS <span>↘</span></a>
+          </div>
+        </div>
+        <div class="orbit-graphic" aria-hidden="true"><div class="orbit-ring ring-a"></div><div class="orbit-ring ring-b"></div><div class="orbit-ring ring-c"></div><span>AM</span><i>✳</i></div>
+        <div class="discipline-strip">
+          <span>ARCHITECTURE</span><span>↗</span><span>DIGITAL FABRICATION</span><span>↗</span><span>VISUAL STORYTELLING</span><span>↗</span><span>INTERFACE DESIGN</span>
+        </div>
+      </section>
+
+      <section class="info-section section-pad" id="experience">
+        <div class="section-heading info-heading">
+          <div><p class="eyebrow red-text">03 / THE BACKGROUND</p><h2>THE <span class="serif-italic">making</span><br>OF IT<span class="red-text">.</span></h2></div>
+          <p class="section-aside">A mix of studio work, fabrication floors, digital products and field experience — each one changing how I look at design.</p>
+        </div>
+        <div class="info-columns">
+          <div class="info-column">
+            <div class="column-heading"><h3>EXPERIENCE</h3><span class="mono">01—10</span></div>
+            <article class="timeline-item"><time>CURRENT</time><div><h4>Flaps &amp; Tabs</h4><p>Italy · Remote Designer (2D / 3D / CAM)</p><small>Working remotely across 2D and 3D design and CAM workflows for sustainable watch-packaging development.</small></div></article>
+            <article class="timeline-item"><time>CURRENT</time><div><h4>Global Youth Camp / AEP</h4><p>Global Ambassador</p><small>Representing the initiative and supporting its international youth community.</small></div></article>
+            <article class="timeline-item"><time>JAN—FEB 2026</time><div><h4>Architectural Spies</h4><p>Varna, Bulgaria · Architectural fabrication technician / Junior architect</p><small>Fabrication, architectural modelling and digital workflows.</small></div></article>
+            <article class="timeline-item"><time>AUG—OCT 2025</time><div><h4>Atelye 70</h4><p>Istanbul, Türkiye · Architecture internship</p></div></article>
+            <article class="timeline-item"><time>JUL—AUG 2025</time><div><h4>MMD Mimarlık</h4><p>Istanbul, Türkiye · Architecture internship</p></div></article>
+            <article class="timeline-item"><time>NOV 2024—JAN 2025</time><div><h4>Atölye K</h4><p>Istanbul, Türkiye · Architectural drafter / Model making</p><small>Architectural models, 3D modelling and fabrication-led design.</small></div></article>
+            <article class="timeline-item"><time>SEP 2023—JUN 2025</time><div><h4>Bluesense AI</h4><p>Vancouver, Canada · UX/UI designer</p></div></article>
+            <article class="timeline-item"><time>AUG—SEP 2024</time><div><h4>Siltaş Yapı</h4><p>Istanbul, Türkiye · Construction internship</p></div></article>
+            <article class="timeline-item"><time>SEP—OCT 2023</time><div><h4>The Kollekt</h4><p>Lahore, Pakistan · Furniture design / modelling intern</p></div></article>
+            <article class="timeline-item"><time>DEC 2022—JAN 2023</time><div><h4>SA Designs</h4><p>Lahore, Pakistan · Architectural intern</p></div></article>
+          </div>
+          <div class="info-column right-column">
+            <div class="column-heading"><h3>EDUCATION & RECOGNITION</h3><span class="mono">2022—NOW</span></div>
+            <article class="timeline-item"><time>2026—NOW</time><div><h4>Master's in Urban Transformation</h4><p>Türkiye · Ongoing</p></div></article>
+            <article class="timeline-item"><time>2022—2026</time><div><h4>Kadir Has University</h4><p>Bachelor of Architecture · Faculty of Art & Design</p><small>Ranked 3rd in the Faculty of Art & Design.</small></div></article>
+            <article class="timeline-item"><time>MAY 2026</time><div><h4>Varna National Award</h4><p>Chamber of Architects in Bulgaria</p><small>Recognition for work within the Invisible City project.</small></div></article>
+            <article class="timeline-item"><time>AUG 2024 / AUG 2023</time><div><h4>KHAS Honour Scholarship</h4><p>Kadir Has University</p></div></article>
+            <article class="timeline-item"><time>FEB 2026</time><div><h4>3D — 4CH Winter School</h4><p>Royal Museums of Art and History · 3D technologies in cultural heritage</p></div></article>
+            <article class="timeline-item"><time>JUN—AUG 2023</time><div><h4>LUMS University</h4><p>Digital Journalism certificate</p></div></article>
+            <div class="mini-block"><p class="eyebrow red-text">PUBLICATION</p><p><strong>Development of an Augmented Map for the INVISIBLE CITY Project</strong><br><span>Mahboob, A. (2025) · Cultural Heritage of Varna and the Black Sea Region 2025</span></p></div>
+            <div class="mini-block"><p class="eyebrow red-text">EXHIBITIONS / SELECTED</p><p>Invisible Cities · Museum of History, Varna<br>Transformative Voids · FAD PORT, KHAS<br>Morphing Spaces · FAD PORT, KHAS<br>Interwoven Spaces · FAD Summer Show<br>Co-living Possibilities · FAD PORT / TSMD Exhibition</p></div>
+          </div>
+        </div>
+        <div class="toolkit-block">
+          <div class="column-heading"><h3>TOOLS I THINK WITH</h3><span class="mono">THE TOOLKIT</span></div>
+          <div class="tool-tags"><span>RHINO 3D</span><span>GRASSHOPPER</span><span>SKETCHUP</span><span>AUTOCAD</span><span>TOUCHDESIGNER</span><span>LUMION</span><span>V-RAY</span><span>ENSCAPE</span><span>TWINMOTION</span><span>D5 RENDER</span><span>ILLUSTRATOR</span><span>PHOTOSHOP</span><span>PREMIERE PRO</span><span>FIGMA</span><span>3D PRINTING</span><span>GIS / MAPPING</span><span>PHOTOGRAMMETRY</span><span>AR / VR / MR</span></div>
+        </div>
+      </section>
+
+      <section class="contact-section section-pad" id="contact">
+        <div class="contact-top"><p class="eyebrow">04 / YOUR TURN</p><span class="mono">GOOD IDEAS START WITH A HELLO</span></div>
+        <h2>HAVE A<br>SPACE IN <span class="serif-italic">mind</span><span class="red-text">?</span></h2>
+        <div class="contact-bottom">
+          <a href="mailto:areeshamahboob123@gmail.com" class="email-link" id="emailLink">areeshamehboob123@gmail.com <span>↗</span></a>
+          <div class="contact-links"><a href="https://www.linkedin.com/in/areesha-mahboob-aa18b2283/" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="#work">EXPLORE PROJECT FILES ↗</a><button id="copyEmail">COPY EMAIL ↗</button></div>
+        </div>
+        <div class="contact-stamp" aria-hidden="true">LET'S<br>MAKE<br>THINGS<span>✳</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer mono"><span>© <span id="yearNow">2026</span> AREESHA MAHBOOB</span><span>MADE WITH CURIOSITY <b>♥</b> IN ISTANBUL</span><a href="#top">BACK TO TOP ↑</a></footer>
+  </div>
+
+  <!-- Project detail overlay -->
+  <div class="project-modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-header mono"><span id="modalLabel">PROJECT FILE / 00</span><button id="closeModal" aria-label="Close project">CLOSE <b>×</b></button></div>
+      <div class="modal-content">
+        <div class="modal-copy">
+          <p class="eyebrow red-text" id="modalType">DIGITAL HERITAGE</p>
+          <h2 id="modalTitle">Invisible City</h2>
+          <p class="modal-meta" id="modalMeta">Varna, Bulgaria · 2026</p>
+          <p class="modal-description" id="modalDescription"></p>
+          <div class="modal-facts" id="modalFacts"></div>
+          <div class="modal-controls"><button id="prevImage" aria-label="Previous image">←</button><span class="mono" id="imageCount">01 / 02</span><button id="nextImage" aria-label="Next image">→</button></div>
+          <div class="modal-project-nav"><button id="prevProject">← PREVIOUS FILE</button><button id="nextProject">NEXT FILE ↗</button></div>
+        </div>
+        <div class="modal-gallery"><div class="gallery-image-wrap"><img id="galleryImage" data-page="7" src="" alt="Project page" /></div><div class="gallery-caption mono"><span id="galleryCaption">SELECTED WORKS / PRESENTATION PAGE</span><span>DRAG YOUR EYES, NOT THE IMAGE.</span></div><div class="gallery-thumbs" id="galleryThumbs"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">EMAIL COPIED <span>✳</span></div>
+  <script>
+const PAGE_IMAGES = {"1":"assets/page-01.webp","2":"assets/page-02.webp","3":"assets/page-03.webp","4":"assets/page-04.webp","5":"assets/page-05.webp","6":"assets/page-06.webp","7":"assets/page-07.webp","8":"assets/page-08.webp","9":"assets/page-09.webp","10":"assets/page-10.webp","11":"assets/page-11.webp","12":"assets/page-12.webp","13":"assets/page-13.webp","14":"assets/page-14.webp","15":"assets/page-15.webp","16":"assets/page-16.webp","17":"assets/page-17.webp","18":"assets/page-18.webp","19":"assets/page-19.webp","20":"assets/page-20.webp","21":"assets/page-21.webp","22":"assets/page-22.webp","23":"assets/page-23.webp","24":"assets/page-24.webp","25":"assets/page-25.webp","26":"assets/page-26.webp","27":"assets/page-27.webp","28":"assets/page-28.webp","29":"assets/page-29.webp","30":"assets/page-30.webp","31":"assets/page-31.webp","32":"assets/page-32.webp","33":"assets/page-33.webp","34":"assets/page-34.webp","35":"assets/page-35.webp","36":"assets/page-36.webp","37":"assets/page-37.webp"};
+const projects = [
+  {
+    id:'00', title:'Invisible City', type:'DIGITAL HERITAGE', meta:'Varna, Bulgaria · 2026', category:'architecture',
+    description:'An augmented cultural heritage mapping project developed within the Invisible City initiative. GIS tools, georeferencing and digital reconstruction bring lost architectural layers back into view, making fragments of the city’s history more accessible through an interactive map.',
+    facts:['Augmented mapping','GIS + georeferencing','Digital reconstruction','Varna Award 2026'], pages:[7,6], caption:'AUGMENTED CULTURAL HERITAGE MAPPING'
+  },
+  {
+    id:'01', title:'Aquatic Waterfront', type:'PUBLIC SPACE / SEA BATH', meta:'Üsküdar, Türkiye · 2026', category:'architecture',
+    description:'A floating sea-bath system shaped by the logic of rocks: fracturing, fragmentation and clustering. Modular platforms deploy, retract and gather into different seasonal configurations, creating changing relationships between movement, light, water and public life.',
+    facts:['4th-year studio','Adaptive platforms','Seasonal scenarios','Waterfront design'], pages:[11,8,9,10,12], caption:'SEA BATH / SPATIAL + TECHNICAL STUDIES'
+  },
+  {
+    id:'02', title:'Morphing Spaces', type:'MULTI-CULTURAL CENTRE', meta:'Ayvansaray, Türkiye · 2025', category:'architecture',
+    description:'A multi-cultural centre and collective workshop exploring how making, learning and everyday neighbourhood life can overlap. Adaptable spaces and moving programme elements create opportunities for collaboration, exchange and community use.',
+    facts:['3rd-year studio','Community + craft','Adaptable programme','Rhino + Grasshopper'], pages:[13,14,15,16,17,18], caption:'COLLECTIVE WORKSHOP / DESIGN DEVELOPMENT'
+  },
+  {
+    id:'03', title:'Interwoven Facets', type:'MUSEUM', meta:'Edirne, Türkiye · 2022', category:'architecture',
+    description:'A museum studio project exploring the relationship between a central spatial spine, intersecting volumes and the boundaries between shared and more private spaces. The project develops its architectural language through structure, enclosure and movement.',
+    facts:['3rd-year studio','Museum design','Spatial sequence','Structural studies'], pages:[19,20,21,22], caption:'MUSEUM / SPATIAL + STRUCTURAL STUDIES'
+  },
+  {
+    id:'04', title:'Gastronomy Hub', type:'ADAPTIVE REUSE / GASTRONOMY', meta:'Bafra, Türkiye · 2024', category:'architecture',
+    description:'An abandoned industrial structure is reimagined as a place for local food culture. A restaurant, hands-on workshops, shared spaces and accommodation form a continuous sequence where regional gastronomy can be made, experienced and shared.',
+    facts:['Adaptive reuse','Industrial heritage','Food + community','Structure project'], pages:[23,25,24,26,27], caption:'GASTRONOMY HUB / ADAPTIVE REUSE'
+  },
+  {
+    id:'05', title:'Mechanical Workshop', type:'COMMERCIAL / WORKSHOP', meta:'Karaköy, Türkiye · 2022', category:'architecture',
+    description:'A commercial workshop project that brings a lightweight, expressive architectural envelope together with flexible working and gathering spaces. The design is developed through structural studies, spatial modelling and visualisation.',
+    facts:['1st-year studio','Commercial programme','Steel structure','Visualisation'], pages:[28,30,29], caption:'MECHANICAL WORKSHOP / DESIGN + VISUALISATION'
+  },
+  {
+    id:'06', title:'Stolik', type:'FURNITURE / PARAMETRIC DESIGN', meta:'2024', category:'object',
+    description:'A discarded chair is reimagined as a functional book rack. Digitally modelled and 3D-printed components are integrated with the original structure, giving the object a new purpose while retaining its character.',
+    facts:['Object reuse','Furniture design','3D printing','Rhino + SketchUp'], pages:[31,32], caption:'STOLIK / EXPLODED AXONOMETRIC + PROTOTYPE'
+  },
+  {
+    id:'07', title:'MAIZ', type:'FURNITURE / PARAMETRIC DESIGN', meta:'2024', category:'object',
+    description:'A furniture design study developed through parametric modelling and technical drawings. The project explores a compact object through component logic, assembly and proportion.',
+    facts:['Furniture design','Parametric study','Rhino + AutoCAD'], pages:[33], caption:'MAIZ / TECHNICAL DRAWINGS'
+  },
+  {
+    id:'08', title:'Doner Shop', type:'PROFESSIONAL PROJECT / INTERIOR', meta:'2026', category:'professional',
+    description:'A contemporary quick-service restaurant designed around efficient food preparation, service and customer circulation. Stainless steel, exposed concrete and integrated lighting create a durable industrial palette, while open preparation and refrigerated displays make the product visible to customers.',
+    facts:['Professional project','Interior design','Service planning','Material + lighting'], pages:[34,35,36], caption:'DONER SHOP / INTERIOR VISUALISATION'
+  }
+];
+
+const $ = (s, root=document) => root.querySelector(s);
+const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+const intro = $('#intro');
+const shell = $('#siteShell');
+const soundToggle = $('#soundToggle');
+let soundEnabled = false;
+let audioContext = null;
+let currentProject = 0;
+let currentPageIndex = 0;
+let toastTimer;
+
+function tinySound(freq=520, duration=.045, volume=.035){
+  if(!soundEnabled) return;
+  try{
+    audioContext ||= new (window.AudioContext || window.webkitAudioContext)();
+    const osc=audioContext.createOscillator(); const gain=audioContext.createGain();
+    osc.type='sine'; osc.frequency.setValueAtTime(freq,audioContext.currentTime);
+    gain.gain.setValueAtTime(volume,audioContext.currentTime);
+    gain.gain.exponentialRampToValueAtTime(.0001,audioContext.currentTime+duration);
+    osc.connect(gain);gain.connect(audioContext.destination);osc.start();osc.stop(audioContext.currentTime+duration);
+  }catch(e){/* Audio is a progressive enhancement. */}
+}
+function setSound(on){soundEnabled=on;soundToggle.textContent=`SOUND: ${on?'ON':'OFF'}`;soundToggle.setAttribute('aria-pressed',String(on));tinySound(640,.07,.025)}
+function enterSite(withSound){
+  soundEnabled=withSound; soundToggle.textContent=`SOUND: ${withSound?'ON':'OFF'}`;soundToggle.setAttribute('aria-pressed',String(withSound));
+  shell.classList.add('entered');shell.setAttribute('aria-hidden','false');intro.classList.add('exit');
+  setTimeout(()=>{intro.style.display='none';document.body.classList.add('site-entered');},1050);
+  if(withSound) tinySound(480,.1,.028);
+}
+$('#enterSound').addEventListener('click',()=>enterSite(true));
+$('#enterQuiet').addEventListener('click',()=>enterSite(false));
+intro.addEventListener('click',e=>{if(e.target===intro)enterSite(false)});
+$('#soundToggle').addEventListener('click',()=>setSound(!soundEnabled));
+
+// Project modal and its page-by-page presentation.
+const modal=$('#projectModal');
+function pagePath(page){return PAGE_IMAGES[String(page)] || ''}
+$$('img[data-page]').forEach(img=>{const n=Number(img.dataset.page);img.src=pagePath(n);});
+function renderProject(index){
+  currentProject=(index+projects.length)%projects.length;currentPageIndex=0;
+  const p=projects[currentProject];
+  $('#modalLabel').textContent=`PROJECT FILE / ${p.id}`;
+  $('#modalType').textContent=p.type;$('#modalTitle').textContent=p.title;$('#modalMeta').textContent=p.meta;
+  $('#modalDescription').textContent=p.description;
+  $('#modalFacts').innerHTML=p.facts.map(f=>`<span>${escapeHTML(f)}</span>`).join('');
+  renderGallery();
+}
+function renderGallery(){
+  const p=projects[currentProject],page=p.pages[currentPageIndex];
+  $('#galleryImage').src=pagePath(page);$('#galleryImage').alt=`${p.title} — portfolio presentation page ${page}`;
+  $('#imageCount').textContent=`${String(currentPageIndex+1).padStart(2,'0')} / ${String(p.pages.length).padStart(2,'0')}`;
+  $('#galleryCaption').textContent=`${p.caption} · PAGE ${page}`;
+  $('#galleryThumbs').innerHTML=p.pages.map((pg,i)=>`<button class="gallery-thumb ${i===currentPageIndex?'active':''}" data-page-index="${i}" aria-label="Show page ${i+1}"><img src="${pagePath(pg)}" alt=""></button>`).join('');
+  $$('.gallery-thumb').forEach(btn=>btn.addEventListener('click',()=>{currentPageIndex=Number(btn.dataset.pageIndex);renderGallery();tinySound(480)}));
+  $('#prevImage').disabled=currentPageIndex===0;$('#nextImage').disabled=currentPageIndex===p.pages.length-1;
+}
+function openProject(index){renderProject(index);modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.classList.add('modal-open');tinySound(570,.06);$('#closeModal').focus();}
+function closeProject(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.classList.remove('modal-open');tinySound(380,.06)}
+$$('.project-card').forEach(card=>card.addEventListener('click',()=>openProject(Number(card.dataset.project))));
+$('#closeModal').addEventListener('click',closeProject);$('#modalBackdrop').addEventListener('click',closeProject);
+$('#prevImage').addEventListener('click',()=>{if(currentPageIndex>0){currentPageIndex--;renderGallery();tinySound(440)}});
+$('#nextImage').addEventListener('click',()=>{if(currentPageIndex<projects[currentProject].pages.length-1){currentPageIndex++;renderGallery();tinySound(540)}});
+$('#prevProject').addEventListener('click',()=>{renderProject(currentProject-1);tinySound(420)});
+$('#nextProject').addEventListener('click',()=>{renderProject(currentProject+1);tinySound(600)});
+document.addEventListener('keydown',e=>{
+  if(modal.classList.contains('open')){
+    if(e.key==='Escape')closeProject();
+    if(e.key==='ArrowLeft'&&currentPageIndex>0){currentPageIndex--;renderGallery()}
+    if(e.key==='ArrowRight'&&currentPageIndex<projects[currentProject].pages.length-1){currentPageIndex++;renderGallery()}
+  } else if(e.key==='Enter'&&intro.style.display!=='none'){enterSite(false)}
+});
+function escapeHTML(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+// Filters and grid / index toggle.
+const grid=$('#projectGrid');
+$$('.filter-chip').forEach(chip=>chip.addEventListener('click',()=>{
+  $$('.filter-chip').forEach(c=>c.classList.remove('active'));chip.classList.add('active');
+  const filter=chip.dataset.filter;
+  $$('.project-card').forEach(card=>{const show=filter==='all'||card.dataset.category===filter;card.classList.toggle('hidden',!show)});
+  tinySound(500);
+}));
+$('#gridView').addEventListener('click',()=>{grid.classList.remove('list-mode');$('#gridView').classList.add('active');$('#listView').classList.remove('active');tinySound(500)});
+$('#listView').addEventListener('click',()=>{grid.classList.add('list-mode');$('#listView').classList.add('active');$('#gridView').classList.remove('active');tinySound(500)});
+
+// Responsive navigation.
+$('#menuToggle').addEventListener('click',()=>{$('.main-nav').classList.toggle('open');tinySound(500)});
+$$('.main-nav a').forEach(a=>a.addEventListener('click',()=>$('.main-nav').classList.remove('open')));
+
+// Copy-email micro interaction.
+$('#copyEmail').addEventListener('click',async()=>{
+  const email='areeshamehboob123@gmail.com';
+  try{await navigator.clipboard.writeText(email);showToast('EMAIL COPIED')}catch(e){showToast(email)}
+  tinySound(700,.07);
+});
+function showToast(message){const t=$('#toast');t.innerHTML=`${escapeHTML(message)} <span>✳</span>`;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+
+// Istanbul clock and page progress.
+function updateClock(){try{$('#localClock').textContent='IST — '+new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Istanbul',hour:'2-digit',minute:'2-digit',second:'2-digit'}).format(new Date())}catch(e){}}
+updateClock();setInterval(updateClock,1000);$('#yearNow').textContent=new Date().getFullYear();
+window.addEventListener('scroll',()=>{const h=document.documentElement.scrollHeight-window.innerHeight;$('#scrollProgress').style.width=(h>0?(window.scrollY/h)*100:0)+'%'});
+
+// Mouse-follow cursor for desktop only, with hover label on actionable objects.
+const dot=$('.cursor-dot'),label=$('.cursor-label');
+if(window.matchMedia('(pointer:fine)').matches){
+  window.addEventListener('mousemove',e=>{dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px';label.style.left=e.clientX+'px';label.style.top=e.clientY+'px'});
+  $$('a,button,.project-card').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{dot.classList.add('big');if(el.classList.contains('project-card'))label.classList.add('visible')});
+    el.addEventListener('mouseleave',()=>{dot.classList.remove('big');label.classList.remove('visible')});
+  });
+}
+
+// Gentle reveal on scroll.
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('in-view');io.unobserve(entry.target)}}),{threshold:.1});
+  $$('.section-heading,.project-card,.manifesto-copy,.timeline-item,.toolkit-block').forEach(el=>{el.classList.add('reveal');io.observe(el)});
+}
+
+</script>
+</body>
+</html>
